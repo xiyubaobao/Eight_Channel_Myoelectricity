@@ -1,0 +1,11 @@
+# 文本统一为 LF；Windows 图片等二进制素材保持原样。
+* text=auto
+*.md text eol=lf
+*.py text eol=lf
+*.json text eol=lf
+.gitignore text eol=lf
+.gitmodules text eol=lf
+*.png binary
+*.jpg binary
+*.mp4 binary
+*.webm binary

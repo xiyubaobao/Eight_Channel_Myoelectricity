@@ -1,0 +1,6 @@
+[submodule "EmgViewer"]
+	path = EmgViewer
+	url = ../EmgViewer.git
+[submodule "Emg_Machine_Learning"]
+	path = Emg_Machine_Learning
+	url = ../Emg_Machine_Learning.git

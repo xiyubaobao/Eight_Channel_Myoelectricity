@@ -1,0 +1,35 @@
+# 本地研究资料、打包资料和开发记录，不进入主仓库。
+/paper/
+/打包资料/
+/docs/
+/C++学习资料/
+/C++/
+/.workbuddy-ai/
+/.memsearch/
+
+# 原始录制、模型和训练历史由本地数据目录保存。
+/data/
+
+# 打包输出及历史上放在根目录的打包文件。
+/output/
+/dist/
+/打包输出/
+/EmgViewer.iss
+/bag.md
+/EmgViewer-Windows离线打包流程.md
+/商家资料.txt
+
+# IDE、本机环境和缓存。
+.idea/
+.vs/
+.vscode/
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+
+# 两个项目由子模块管理，不要在此忽略其目录。
+# README 展示素材独立存放在 assets/readme/，随主仓库保存。
